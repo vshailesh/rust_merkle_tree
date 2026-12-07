@@ -2,7 +2,7 @@
 
 - A library implementation of Merkle Tree in Rust.
 
-### To run test the following commands
+### To run test, run the following commands
 `make test`
 
 ### To build the project
